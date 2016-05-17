@@ -14,3 +14,4 @@ Welcome to the verification wiki!
 ###resources
 * [k-frameworks](http://www.kframework.org/index.php/Main_Page)
 * [Jitk: A Trustworthy In-Kernel Interpreter Infrastructure](http://css.csail.mit.edu/jitk/)
+* [The BSD Packet Filter: A New Architecture for User-level Packet Capture](http://usenix.org/publications/library/proceedings/sd93/mccanne.pdf)
