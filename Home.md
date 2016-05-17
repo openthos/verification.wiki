@@ -1,7 +1,7 @@
 Welcome to the verification wiki!
 2016.5.16
 
-Domain specific languages modeling and verification environment in k-framework
+##Domain specific languages modeling and verification environment in k-framework
 
 ###plan
 * stage 1 project
