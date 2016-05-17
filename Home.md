@@ -1,9 +1,9 @@
 Welcome to the verification wiki!
 2016.5.16
 
-##Domain specific languages modeling and verification environment in k-framework
+###Domain specific languages based OS kernel modelling and verification environment in k-framework
 
-###plan
+###plan (2016.5.16-8.15)
 * stage 1 project
  - implement SCPL and BPF in k
  - implement SCPL to BPF compiler with k
