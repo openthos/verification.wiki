@@ -5,7 +5,8 @@ Welcome to the verification wiki!
 
 ###plan (2016.5.16-8.15)
 * stage 1 project
- - implement SCPL and BPF in k
+ - implement SCPL in k, with language extension that the running of SCPL rules to filter input sequence of system calls can be simulated
+ - implement BPF in k
  - implement SCPL to BPF compiler in k
  - transfer the verification implemented by the [Jitk paper](http://css.csail.mit.edu/jitk/) into k
 * stage 2 project
