@@ -16,4 +16,4 @@ Welcome to the verification wiki!
 * [k-frameworks](http://www.kframework.org/index.php/Main_Page)
 * [Jitk: A Trustworthy In-Kernel Interpreter Infrastructure](http://css.csail.mit.edu/jitk/)
 * [The BSD Packet Filter: A New Architecture for User-level Packet Capture](http://www.tcpdump.org/papers/bpf-usenix93.pdf)
-* [K Semantics for Assembly Languages: A Case Study](https://www.infona.pl/resource/bwmeta1.element.elsevier-b4fef5b4-1c96-3de5-8551-5fc58cf328a6)
+* [K Semantics for Assembly Languages: A Case Study](https://github.com/openthos/verification/blob/master/K%20Semantics%20for%20Assembly%20Languages-A%20Case%20Study-20151123.pdf)
